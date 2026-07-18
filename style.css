@@ -1,0 +1,206 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#181818;
+    color:white;
+    font-size:18px;
+}
+
+header{
+    background:#202020;
+    text-align:center;
+    padding:35px;
+    border-bottom:3px solid crimson;
+}
+
+header h1{
+    margin:0;
+    color:crimson;
+    font-size:48px;
+    transition:0.3s;
+}
+
+header h1:hover{
+    letter-spacing:3px;
+}
+
+header p{
+    margin-top:10px;
+    color:#cccccc;
+    font-size:20px;
+}
+
+nav{
+    background:#2b2b2b;
+    text-align:center;
+    padding:18px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 25px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:crimson;
+}
+
+.welcome-banner{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.welcome-banner h2{
+    color:crimson;
+    font-size:40px;
+}
+
+.welcome-banner p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    font-size:19px;
+}
+
+main{
+    width:85%;
+    margin:auto;
+    padding:40px 0;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h2{
+    color:crimson;
+    font-size:40px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    font-size:19px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:crimson;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#ff4d4d;
+    transform:translateY(-5px);
+    box-shadow:0 0 15px crimson;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:320px;
+    height:320px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid crimson;
+    transition:0.4s;
+}
+
+.hero-image img:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px crimson;
+}
+
+.card{
+    background:#252525;
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 20px rgba(220,20,60,0.5);
+}
+
+.card h2{
+    color:crimson;
+    font-size:30px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills{
+    list-style:none;
+    padding:0;
+}
+
+.skills li{
+    padding:12px 0;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.skills li:hover{
+    color:crimson;
+    padding-left:10px;
+}
+
+@media screen and (max-width:768px){
+
+header h1{
+    font-size:36px;
+}
+
+header p{
+    font-size:18px;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-image img{
+    width:240px;
+    height:240px;
+}
+
+nav a{
+    display:inline-block;
+    margin:10px 12px;
+}
+
+.welcome-banner h2{
+    font-size:32px;
+}
+
+.hero-text h2{
+    font-size:32px;
+}
+
+}
